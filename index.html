@@ -75,6 +75,33 @@ h3{margin:0 0 10px;font-size:14px;font-weight:600}
 .song .bt button{border-color:transparent;color:var(--mu);padding:4px 8px;font-size:13px}
 .song .bt button:hover{color:var(--tx)}
 .empty{grid-column:1/-1;text-align:center;padding:56px 0}
+.main.nopanel{grid-template-columns:minmax(0,1fr);max-width:1800px;padding-top:16px}
+.main.nopanel aside{display:none}
+.main.nopanel>div:first-child{display:flex;flex-direction:column;width:100%;max-width:max(640px,calc((100vh - 280px)*16/9));margin:0 auto}
+.main.nopanel #msg{order:1}
+.main.nopanel>div:first-child>.mu{order:8}
+.main.nopanel #banner{order:9}
+#pbtn{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#pbtn[aria-pressed="true"]{border-color:var(--ac)}
+@media(max-width:600px){#pbtn span,#cbtn span{display:none}}
+#cbtn{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#cbtn[aria-pressed="true"]{border-color:var(--ac)}
+#vnote{position:absolute;left:14px;top:14px;max-width:min(70%,640px);padding:8px 12px;background:rgba(0,0,0,.72);color:#fff;border-radius:8px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow:hidden;pointer-events:none;text-align:left}
+#vnote:empty,.main:not(.cine) #vnote{display:none}
+.main.cine{grid-template-columns:minmax(0,1fr);max-width:none;padding:12px 20px 24px}
+.main.cine>div:first-child{display:flex;flex-direction:column;width:100%;max-width:none;margin:0}
+.main.cine #vbox{aspect-ratio:auto;width:100%;height:min(calc((100vw - 40px)*.5625),calc(100vh - 100px));min-height:360px}
+.main.cine #msg{order:1}
+.main.cine>div:first-child>.mu{order:8}
+.main.cine #banner{order:9}
+.main.cine aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;align-items:start;margin-top:16px}
+.main.cine aside .card{margin:0}
+.main.nopanel.cine aside{display:none}
+select{background:var(--in);color:var(--tx);border:1px solid transparent;border-radius:8px;padding:7px 8px;font:inherit;cursor:pointer}
+select:focus{outline:none;border-color:var(--ac)}
+.bulk{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 4px;padding-top:12px;border-top:1px solid var(--ln)}
+.bulk input{width:70px}
+.bulk #bgo{flex:1 1 100%}
 .vol{display:flex;align-items:center;gap:4px}
 #mute{width:32px;height:32px;padding:0;border-radius:50%;border-color:transparent;display:grid;place-items:center;color:var(--mu)}
 #mute:hover{color:var(--tx)}
@@ -89,13 +116,13 @@ input[type=range]{width:84px;padding:0;background:transparent;border:0;accent-co
  <div class="foot"><button id="exp">Exportar copia</button><button id="imp">Importar copia</button><input id="file" type="file" accept=".json" hidden><span class="mu">Las canciones se guardan en este navegador. Haz una copia de vez en cuando.</span></div>
 </div>
 <div id="app" hidden>
-<div class="top"><button id="back" class="ghost" title="Volver a la biblioteca"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><span>Biblioteca</span></button><input id="name" placeholder="Nombre de la canción"></div>
+<div class="top"><button id="back" class="ghost" title="Volver a la biblioteca"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><span>Biblioteca</span></button><input id="name" placeholder="Nombre de la canción"><button id="cbtn" aria-pressed="false" title="Modo cine (T)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/></svg><span>Cine</span></button><button id="pbtn" aria-pressed="true" title="Mostrar u ocultar puntos y notas (P)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg><span>Puntos y notas</span></button></div>
 <div class="main">
  <div>
   <div id="vbox">Pega un enlace de YouTube y pulsa Cargar</div>
   <div id="banner">Aquí verás la nota activa mientras reproduces.</div>
   <div id="tl"><div id="tlc"></div><div id="head"></div></div>
-  <div class="mu" style="margin-top:4px">Cuanto más intenso el naranja, más rápido el tramo. Los puntos son notas. Atajos: ← → mueven 5 s, Mayús ← → 1 s, ↑ ↓ volumen, M silencio, Espacio pausa.</div>
+  <div class="mu" style="margin-top:4px">Cuanto más intenso el naranja, más rápido el tramo. Los puntos son notas. Atajos: ← → mueven 5 s, Mayús ← → 1 s, ↑ ↓ volumen, M silencio, P panel, T cine, Espacio pausa.</div>
   <div class="bar">
    <button id="play" class="pri" title="Reproducir o pausar"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><span id="time" class="mu">0:00 / 0:00</span><span class="vol"><button id="mute" title="Silenciar (M)"></button><input id="vol" type="range" min="0" max="100" step="1" value="100" title="Volumen"></span><span class="sp"></span>
    <button id="ba" title="Marcar inicio del bucle">A</button><button id="bb" title="Marcar final del bucle">B</button><button id="lp">Bucle</button><span id="ab" class="mu"></span><span class="sp"></span>
@@ -109,6 +136,7 @@ input[type=range]{width:84px;padding:0;background:transparent;border:0;accent-co
    <h3>Puntos de velocidad</h3>
    <div class="mu" style="margin-bottom:8px">Desde cada punto, el vídeo va a esa velocidad hasta el siguiente. YouTube puede redondear valores raros.</div>
    <div id="pts"></div>
+   <div class="bulk"><span class="mu">Cambiar todos los</span><select id="bfrom" title="Velocidad a cambiar"></select><span class="mu">a</span><input id="bto" type="number" min="25" max="200" step="5" placeholder="nuevo"><span class="mu">%</span><button id="bgo">Aplicar</button></div><div id="bmsg" class="mu" style="min-height:18px;margin-bottom:6px"></div>
    <button id="addp" style="width:100%;margin-top:4px">Añadir punto aquí</button>
   </div>
   <div class="card">
@@ -170,7 +198,7 @@ function openSong(id){
  S=s;S.last=Date.now();save();
  cur=0;dur=0;playing=false;ready=false;applied=null;rate=1;volOk=false;
  $('#lib').hidden=true;$('#app').hidden=false;$('#name').value=S.name;document.title=S.name||'timesound';
- $('#vbox').innerHTML='<iframe id="yt" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube.com/embed/'+S.vid+'?enablejsapi=1&controls=0&rel=0&playsinline=1&modestbranding=1'+(location.protocol.indexOf('http')===0?'&origin='+encodeURIComponent(location.origin):'')+'"></iframe><div id="shield"></div>';
+ $('#vbox').innerHTML='<iframe id="yt" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube.com/embed/'+S.vid+'?enablejsapi=1&controls=0&rel=0&playsinline=1&modestbranding=1'+(location.protocol.indexOf('http')===0?'&origin='+encodeURIComponent(location.origin):'')+'"></iframe><div id="shield"></div><div id="vnote"></div>';
  ifr=$('#yt');$('#shield').onclick=toggle;
  ifr.onload=()=>{clearInterval(hs);let n=0;hs=setInterval(()=>{
   if(ready||++n>30){clearInterval(hs);if(!ready)msg(location.protocol==='file:'?'YouTube no deja reproducir desde un archivo local. Ábrelo con un servidor, por ejemplo http://localhost:8000.':'El reproductor no responde. Puede que este sitio no permita el vídeo incrustado.');return}
@@ -205,10 +233,13 @@ function renderTL(){
  $('#tlc').innerHTML=h;
 }
 function renderPts(){
- let h='<div class="row"><span class="mu">inicio</span><input type="number" min="25" max="200" step="5" value="'+S.base+'" data-k="b"><span class="mu">% velocidad base</span><span></span><span></span></div>';
+ let h='<div class="row"><span class="mu">inicio</span><input type="number" min="25" max="200" step="5" value="'+S.base+'" data-k="b"><span class="mu">% base</span><span></span><span></span></div>';
  sorted().forEach(p=>{const i=S.pts.indexOf(p);
   h+='<div class="row"><input value="'+fmt(p.t,1)+'" data-k="t" data-i="'+i+'"><input type="number" min="25" max="200" step="5" value="'+p.s+'" data-k="s" data-i="'+i+'"><input value="'+esc(p.l||'')+'" placeholder="Etiqueta" data-k="l" data-i="'+i+'"><button data-a="go" data-i="'+i+'" title="Ir aquí">▶</button><button data-a="del" data-i="'+i+'" title="Borrar">×</button></div>'});
  $('#pts').innerHTML=h;
+ const sp=[...new Set([S.base].concat(S.pts.map(p=>p.s)))].sort((a,b)=>a-b);
+ if(!sp.includes(bfrom))bfrom=sp[0];
+ $('#bfrom').innerHTML=sp.map(v=>'<option value="'+v+'"'+(v===bfrom?' selected':'')+'>'+v+'%</option>').join('');
 }
 function renderNotes(){
  $('#notes').innerHTML=S.notes.map((n,i)=>'<div class="nrow"><button data-a="go" data-i="'+i+'">'+fmt(n.t)+'</button><textarea rows="2" data-i="'+i+'">'+esc(n.text)+'</textarea><button data-a="del" data-i="'+i+'" title="Borrar">×</button></div>').join('');
@@ -226,7 +257,7 @@ function paint(t){
  const real=Math.round(rate*100);$('#real').textContent=Math.abs(real-sp)>1?'(YouTube: '+real+'%)':'';
  $('#addn').textContent='Añadir en '+fmt(t);
  let ai=-1;S.notes.forEach((n,i)=>{if(n.t<=t)ai=i});
- if(ai!==lastN){lastN=ai;$('#banner').textContent=ai>=0?S.notes[ai].text:'Aquí verás la nota activa mientras reproduces.';
+ if(ai!==lastN){lastN=ai;const vn=$('#vnote');if(vn)vn.textContent=ai>=0?S.notes[ai].text:'';$('#banner').textContent=ai>=0?S.notes[ai].text:'Aquí verás la nota activa mientras reproduces.';
   document.querySelectorAll('.nrow').forEach((r,i)=>r.classList.toggle('act',i===ai))}
 }
 setInterval(()=>{
@@ -277,6 +308,27 @@ $('#url').addEventListener('keydown',e=>{if(e.key==='Enter')addSong()});
 $('#back').onclick=()=>{location.hash=''};
 $('#vol').addEventListener('input',e=>setVol(+e.target.value));
 $('#mute').onclick=toggleMute;
+let panel=true;try{panel=localStorage.getItem('ytp:panel')!=='0'}catch(e){}
+function applyPanel(){document.querySelector('.main').classList.toggle('nopanel',!panel);$('#pbtn').setAttribute('aria-pressed',panel)}
+function togglePanel(){panel=!panel;try{localStorage.setItem('ytp:panel',panel?'1':'0')}catch(e){}applyPanel()}
+$('#pbtn').onclick=togglePanel;
+let cine=false;try{cine=localStorage.getItem('ytp:cine')==='1'}catch(e){}
+function applyCine(){document.querySelector('.main').classList.toggle('cine',cine);$('#cbtn').setAttribute('aria-pressed',cine)}
+function toggleCine(){cine=!cine;try{localStorage.setItem('ytp:cine',cine?'1':'0')}catch(e){}applyCine();if(cine)window.scrollTo({top:0})}
+$('#cbtn').onclick=toggleCine;
+let bfrom=null;
+$('#bfrom').addEventListener('change',e=>{bfrom=+e.target.value;$('#bmsg').textContent='';e.target.blur()});
+function bulk(){
+ const to=Math.round(+$('#bto').value);
+ if(bfrom===null){$('#bmsg').textContent='No hay velocidades que cambiar.';return}
+ if(!(to>=25&&to<=200)){$('#bmsg').textContent='Escribe un porcentaje entre 25 y 200.';return}
+ let n=0;if(S.base===bfrom){S.base=to;n++}
+ S.pts.forEach(p=>{if(p.s===bfrom){p.s=to;n++}});
+ const from=bfrom;bfrom=to;$('#bto').value='';applied=null;save();render();
+ $('#bmsg').textContent=n+(n===1?' tramo cambiado':' tramos cambiados')+' de '+from+'% a '+to+'%.';
+}
+$('#bgo').onclick=bulk;
+$('#bto').addEventListener('keydown',e=>{if(e.key==='Enter')bulk()});
 addEventListener('pointerup',e=>{const b=e.target.closest&&e.target.closest('button,input[type=range]');if(b)setTimeout(()=>b.blur(),0)});
 $('#name').addEventListener('input',e=>{if(S){S.name=e.target.value;document.title=S.name||'timesound';save()}});
 $('#grid').addEventListener('click',e=>{
@@ -298,9 +350,12 @@ addEventListener('keydown',e=>{
  else if(e.code==='ArrowUp'){e.preventDefault();setVol(vol+5)}
  else if(e.code==='ArrowDown'){e.preventDefault();setVol(vol-5)}
  else if(e.code==='KeyM')toggleMute();
+ else if(e.code==='KeyP')togglePanel();
+ else if(e.code==='KeyT')toggleCine();
+ else if(e.code==='Escape'&&cine)toggleCine();
 });
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
-paintVol();
+paintVol();applyPanel();applyCine();
 route();
 </script>
 </body>
