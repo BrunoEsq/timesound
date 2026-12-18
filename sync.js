@@ -95,6 +95,16 @@ function start() {
   const sent = new Map();             // última versión enviada o recibida
   const seen = new Map();             // para detectar cambios reales
 
+  const validRemoteSong = s => s && typeof s === 'object'
+    && typeof s.id === 'string' && s.id.length > 0 && s.id.length <= 100
+    && typeof s.vid === 'string' && s.vid.length <= 20
+    && typeof s.name === 'string' && s.name.length <= 500
+    && Array.isArray(s.pts) && s.pts.length <= 5000
+    && Array.isArray(s.notes) && s.notes.length <= 5000
+    && s.loop && typeof s.loop === 'object' && !Array.isArray(s.loop)
+    && typeof s.base === 'number'
+    && typeof s.auto === 'boolean';
+
   const remember = () => {
     try { localStorage.setItem('ts:sync', JSON.stringify({ uid: meta.uid, ids: [...ids] })); } catch (e) {}
   };
@@ -113,6 +123,7 @@ function start() {
     clearTimeout(timer);
     if (!user || !ready) return;
     for (const s of LIB.songs) {
+      if (!validRemoteSong(s)) continue;
       const json = JSON.stringify(s);
       if (sent.get(s.id) === json) continue;
       sent.set(s.id, json);
@@ -155,6 +166,9 @@ function start() {
 
   function pull(snap) {
     const remote = new Map(snap.docs.map(d => [d.id, d.data()]));
+    for (const [id, song] of [...remote]) {
+      if (song.id !== id || !validRemoteSong(song)) remote.delete(id);
+    }
     let changed = false, openChanged = false;
     for (const [id, r] of remote) {
       let s = LIB.songs.find(x => x.id === id);

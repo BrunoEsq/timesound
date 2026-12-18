@@ -1,0 +1,39 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/songs/{songId} {
+      allow read, delete: if request.auth != null
+                          && request.auth.uid == userId;
+
+      allow create, update: if request.auth != null
+                           && request.auth.uid == userId
+                           && songId == request.resource.data.id
+                           && request.resource.data.id is string
+                           && request.resource.data.id.size() > 0
+                           && request.resource.data.id.size() <= 100
+                           && request.resource.data.vid is string
+                           && request.resource.data.vid.size() <= 20
+                           && request.resource.data.name is string
+                           && request.resource.data.name.size() <= 500
+                           && request.resource.data.pts is list
+                           && request.resource.data.pts.size() <= 5000
+                           && request.resource.data.notes is list
+                           && request.resource.data.notes.size() <= 5000
+                           && request.resource.data.loop is map
+                           && request.resource.data.base is number
+                           && request.resource.data.auto is bool
+                           && (!request.resource.data.keys().hasAny(['added'])
+                               || request.resource.data.added is number)
+                           && (!request.resource.data.keys().hasAny(['last'])
+                               || request.resource.data.last is number)
+                           && (!request.resource.data.keys().hasAny(['mod'])
+                               || request.resource.data.mod is number)
+                           && request.resource.size() <= 1048576;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
