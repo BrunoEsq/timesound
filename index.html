@@ -107,10 +107,19 @@ select:focus{outline:none;border-color:var(--ac)}
 #mute:hover{color:var(--tx)}
 input[type=range]{width:84px;padding:0;background:transparent;border:0;accent-color:var(--ac);cursor:pointer}
 .foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.acc{margin-left:auto;text-align:right}
+#glogin{display:inline-flex;align-items:center;gap:8px;background:var(--pn);border-radius:999px;padding:8px 16px}
+#glogin:hover{border-color:var(--ac)}
+@media(max-width:600px){.brand{flex-wrap:wrap}.acc{margin:0;width:100%;text-align:left}}
 </style>
 </head>
 <body>
-<div id="lib" class="lib"><div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><div><h1>timesound</h1><p class="mu">Tu biblioteca de práctica</p></div></div>
+<div id="lib" class="lib"><div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><div><h1>timesound</h1><p class="mu">Tu biblioteca de práctica</p></div>
+ <div class="acc">
+  <button id="glogin"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Continuar con Google</span></button>
+  <div id="gmsg" class="mu"></div>
+ </div>
+</div>
  <div class="card"><div class="add"><input id="url" placeholder="Enlace de YouTube"><input id="nm" placeholder="Nombre (opcional)"><button id="load" class="on">Añadir canción</button></div><div id="lmsg" class="mu" style="min-height:18px"></div></div>
  <div id="grid" class="grid"></div>
  <div class="foot"><button id="exp">Exportar copia</button><button id="imp">Importar copia</button><input id="file" type="file" accept=".json" hidden><span class="mu">Las canciones se guardan en este navegador. Haz una copia de vez en cuando.</span></div>
@@ -358,5 +367,6 @@ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}
 paintVol();applyPanel();applyCine();
 route();
 </script>
+<script type="module" src="sync.js"></script>
 </body>
 </html>
