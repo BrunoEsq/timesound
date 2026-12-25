@@ -1,164 +1,1157 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 <head>
-<meta name="google-site-verification" content="ZvWyTkZ6vraHHazO-sKptKNlEq-9GDdpFDiIK7fgmmA" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="ZvWyTkZ6vraHHazO-sKptKNlEq-9GDdpFDiIK7fgmmA" />
+<title>Aprende a tocar cualquier instrumento con YouTube | timesound</title>
+<meta name="description" content="Practica y aprende a tocar cualquier instrumento usando vídeos de YouTube: bucle A-B, puntos de velocidad automáticos y notas o tablaturas sincronizadas. Gratis.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="timesound">
+<link rel="canonical" href="https://TUDOMINIO.COM/">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#FF6A00">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>timesound</title>
+<meta name="theme-color" content="#09090b" id="tc-meta">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="timesound">
+<meta property="og:title" content="timesound — Aprende a tocar cualquier instrumento con YouTube">
+<meta property="og:description" content="Convierte cualquier vídeo de YouTube en tu sala de ensayo: bucle A-B, cambios de velocidad automáticos por tramos y notas o tablaturas sincronizadas.">
+<meta property="og:url" content="https://TUDOMINIO.COM/">
+<meta property="og:image" content="https://TUDOMINIO.COM/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Interfaz de timesound con línea de tiempo de velocidad, bucle A-B y notas sincronizadas">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="timesound — Aprende a tocar cualquier instrumento con YouTube">
+<meta name="twitter:description" content="Practica guitarra, piano, bajo, batería o cualquier instrumento con bucles A-B, velocidad por tramos y notas sincronizadas.">
+<meta name="twitter:image" content="https://TUDOMINIO.COM/og-image.png">
+
+<script>try{const t=localStorage.getItem('ytp:theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://TUDOMINIO.COM/#website",
+      "url": "https://TUDOMINIO.COM/",
+      "name": "timesound",
+      "inLanguage": "es",
+      "description": "Herramienta web gratuita para aprender a tocar cualquier instrumento practicando con vídeos de YouTube."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://TUDOMINIO.COM/#app",
+      "name": "timesound",
+      "url": "https://TUDOMINIO.COM/",
+      "applicationCategory": "MusicApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "description": "Biblioteca de práctica musical sobre vídeos de YouTube con bucle A-B, puntos de velocidad automáticos entre el 25 % y el 200 %, notas y tablaturas sincronizadas, modo cine y atajos de teclado.",
+      "featureList": [
+        "Bucle A-B para repetir pasajes difíciles",
+        "Puntos de velocidad automáticos por tramos (25 % a 200 %)",
+        "Notas y fragmentos de tablatura sincronizados con el vídeo",
+        "Línea de tiempo visual por intensidad de velocidad",
+        "Modo cine y atajos de teclado para practicar sin soltar el instrumento",
+        "Biblioteca local exportable e importable en JSON"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://TUDOMINIO.COM/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué instrumentos puedo practicar con timesound?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sirve para cualquier instrumento: guitarra acústica o eléctrica, piano, bajo, batería, violín, saxofón, ukelele, flauta o canto. Funciona con cualquier vídeo de YouTube que permita reproducción incrustada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funcionan los puntos de velocidad automáticos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes marcar un segundo concreto y asignar una velocidad entre el 25 % y el 200 %. Cuando llega ese punto, timesound cambia automáticamente el ritmo del vídeo hasta el siguiente marcador. También permite cambiar varias velocidades en bloque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se guardan mis canciones, bucles y notas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tu biblioteca se guarda directamente en tu navegador. Además, puedes exportar e importar copias de seguridad en formato JSON en cualquier momento o iniciar sesión con Google para sincronizar tu práctica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué YouTube redondea algunas velocidades o no carga un vídeo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El reproductor oficial de YouTube puede ajustar valores poco habituales a los saltos de velocidad que admite y bloquear la carga si el propietario del canal ha desactivado la inserción en webs externas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta instalar algún programa o pagar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. timesound funciona gratis directamente desde el navegador en ordenador y móvil, sin descargas ni instalaciones."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
 <style>
-:root{--bg:#f6f6f4;--pn:#fff;--ln:#e5e5e1;--tx:#17171a;--mu:#6d6d75;--ac:#FF6A00;--in:#efefec;--onac:#111;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c0d;--pn:#151517;--ln:#262629;--tx:#ededef;--mu:#8c8c94;--in:#1d1d20;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0c0c0d;--pn:#151517;--ln:#262629;--tx:#ededef;--mu:#8c8c94;--in:#1d1d20;color-scheme:dark}
+:root{
+  --bg:#09090b;
+  --bg2:#101015;
+  --pn:rgba(19,19,24,.88);
+  --pn-solid:#131318;
+  --in:#1b1b22;
+  --ln:rgba(255,255,255,.08);
+  --ln-hi:rgba(255,255,255,.16);
+  --tx:#f4f4f6;
+  --mu:#9b9ba8;
+  --ac:#FF6A00;
+  --ac2:#ff9447;
+  --ac-soft:rgba(255,106,0,.14);
+  --ac-line:rgba(255,106,0,.38);
+  --onac:#111114;
+  --glass:rgba(9,9,11,.74);
+  --dot:rgba(255,255,255,.045);
+  --glow:rgba(255,106,0,.19);
+  --shadow-lg:0 24px 64px -16px rgba(0,0,0,.72),0 1px 0 rgba(255,255,255,.06) inset;
+  --shadow-sm:0 8px 24px -12px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.05) inset;
+  --danger:#ff6b6b;
+  --r-lg:18px;
+  --r-md:12px;
+  --r-sm:9px;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:root[data-theme="light"]{
+  --bg:#f4f3ef;
+  --bg2:#eae8e1;
+  --pn:rgba(255,255,255,.9);
+  --pn-solid:#ffffff;
+  --in:#ecebe4;
+  --ln:rgba(17,17,20,.09);
+  --ln-hi:rgba(17,17,20,.17);
+  --tx:#141418;
+  --mu:#595963;
+  --ac:#FF6A00;
+  --ac2:#e25300;
+  --ac-soft:rgba(255,106,0,.11);
+  --ac-line:rgba(255,106,0,.36);
+  --onac:#111114;
+  --glass:rgba(244,243,239,.82);
+  --dot:rgba(17,17,20,.055);
+  --glow:rgba(255,106,0,.16);
+  --shadow-lg:0 22px 52px -18px rgba(17,17,20,.16),0 1px 0 rgba(255,255,255,.9) inset;
+  --shadow-sm:0 6px 20px -10px rgba(17,17,20,.1),0 1px 0 rgba(255,255,255,.8) inset;
+  --danger:#c92a2a;
+  color-scheme:light;
+}
+
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{
+  margin:0;
+  min-height:100vh;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(980px 480px at 50% -110px,var(--glow),transparent 65%),
+    radial-gradient(560px 380px at 88% 12%,rgba(255,148,71,.07),transparent 60%),
+    radial-gradient(var(--dot) 1px,transparent 1px);
+  background-size:auto,auto,24px 24px;
+  color:var(--tx);
+  font:14px/1.55 var(--font);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
 [hidden]{display:none!important}
-.logo{width:28px;height:28px;display:block;flex:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.logo{width:30px;height:30px;display:block;flex:none;border-radius:8px;box-shadow:0 4px 14px rgba(255,106,0,.28)}
 .mu{color:var(--mu);font-size:13px}
-button{background:transparent;color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit;font-weight:500;transition:background .15s,border-color .15s,filter .15s}
-button:hover{background:var(--in)}
+
+/* Controles base */
+button{
+  background:var(--pn-solid);
+  color:var(--tx);
+  border:1px solid var(--ln);
+  border-radius:var(--r-sm);
+  padding:8px 13px;
+  cursor:pointer;
+  font:500 13px/1.2 var(--font);
+  transition:background .18s,border-color .18s,color .18s,transform .12s,box-shadow .18s,filter .18s;
+}
+button:hover{background:var(--in);border-color:var(--ln-hi)}
+button:active{transform:translateY(1px)}
 button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-button.on{background:var(--ac);border-color:var(--ac);color:var(--onac)}
-button.on:hover{background:var(--ac);filter:brightness(1.08)}
-button.pri{width:44px;height:44px;padding:0;border-radius:50%;background:var(--ac);border-color:var(--ac);color:var(--onac);display:grid;place-items:center}
-button.pri:hover{background:var(--ac);filter:brightness(1.08)}
-button.ghost{border-color:transparent;display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px}
-input,textarea{background:var(--in);color:var(--tx);border:1px solid transparent;border-radius:8px;padding:8px 10px;font:inherit;min-width:0;width:100%;transition:border-color .15s}
-input:focus,textarea:focus{outline:none;border-color:var(--ac)}
-textarea{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
-.top{display:flex;gap:12px;align-items:center;padding:12px 24px;border-bottom:1px solid var(--ln)}
-.top input{flex:1;background:transparent;font-size:17px;font-weight:600;letter-spacing:-.01em}
-.top input:hover{border-color:var(--ln)}
-.top input:focus{background:var(--in)}
-.main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;padding:24px;max-width:1360px;margin:0 auto;align-items:start}
-@media(max-width:900px){.main{grid-template-columns:1fr;padding:14px;gap:16px}.top{padding:10px 14px}}
-#vbox{position:relative;aspect-ratio:16/9;background:#000;color:#999;border-radius:12px;overflow:hidden;display:grid;place-items:center;text-align:center;padding:12px;box-shadow:0 10px 32px rgba(0,0,0,.2)}
+button.on{
+  background:linear-gradient(135deg,var(--ac),#ff852d);
+  border-color:var(--ac);
+  color:var(--onac);
+  font-weight:700;
+  box-shadow:0 6px 20px -6px rgba(255,106,0,.55),0 1px 0 rgba(255,255,255,.35) inset;
+}
+button.on:hover{filter:brightness(1.07);border-color:var(--ac2)}
+button.pri{
+  width:46px;height:46px;padding:0;border-radius:50%;
+  background:linear-gradient(135deg,var(--ac),#ff852d);
+  border:1px solid rgba(255,255,255,.25);
+  color:var(--onac);
+  display:grid;place-items:center;
+  box-shadow:0 0 0 4px rgba(255,106,0,.14),0 10px 26px -6px rgba(255,106,0,.62);
+}
+button.pri:hover{filter:brightness(1.08);transform:scale(1.04)}
+button.pri:active{transform:scale(.96)}
+button.ghost{background:transparent;border-color:transparent;display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;font-weight:600}
+button.ghost:hover{background:var(--in);border-color:var(--ln)}
+
+input,textarea,select{
+  background:var(--in);
+  color:var(--tx);
+  border:1px solid var(--ln);
+  border-radius:var(--r-sm);
+  padding:9px 12px;
+  font:inherit;
+  min-width:0;
+  width:100%;
+  transition:border-color .18s,box-shadow .18s,background .18s;
+}
+input::placeholder,textarea::placeholder{color:var(--mu);opacity:.78}
+input:focus,textarea:focus,select:focus{
+  outline:none;
+  border-color:var(--ac);
+  box-shadow:0 0 0 3px var(--ac-soft);
+}
+textarea{font:13px/1.55 var(--mono);resize:vertical}
+select{cursor:pointer;padding:8px 10px}
+
+kbd{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:22px;height:22px;padding:0 6px;
+  border-radius:6px;
+  background:var(--in);
+  border:1px solid var(--ln-hi);
+  box-shadow:0 2px 0 var(--ln);
+  color:var(--tx);
+  font:600 11px/1 var(--mono);
+  vertical-align:middle;
+}
+
+/* ==================== VISTA BIBLIOTECA Y HEADER ==================== */
+.lib{max-width:none;margin:0;padding:0 0 56px}
+.lib>main{max-width:1120px;margin:0 auto;padding:44px 24px 0}
+.lib>.site-foot{width:min(calc(100% - 48px),1072px);margin:0 auto;padding:24px 0 0}
+.lib-head,#sec-feat,#sec-faq{scroll-margin-top:78px}
+
+.brand{
+  position:sticky;top:0;z-index:30;
+  width:100%;
+  background:var(--glass);
+  border-bottom:1px solid var(--ln);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+}
+.brand-in{
+  max-width:1120px;margin:0 auto;
+  height:60px;padding:0 24px;
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;gap:16px;
+}
+
+.brand-id{
+  justify-self:start;
+  display:inline-flex;align-items:center;gap:10px;
+  padding:4px 0;background:transparent;border:0;color:inherit;
+  cursor:pointer;
+}
+.brand-id:hover{background:transparent;opacity:.88}
+.brand-id:active{transform:none}
+.brand .logo{width:28px;height:28px;border-radius:8px;box-shadow:0 3px 12px rgba(255,106,0,.32)}
+.brand-name{margin:0;font-size:16px;font-weight:800;letter-spacing:-.03em;line-height:1;display:block}
+
+.top-nav{
+  justify-self:center;
+  display:flex;align-items:center;gap:2px;
+  padding:3px;border-radius:999px;
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--ln);
+}
+:root[data-theme="light"] .top-nav{background:rgba(17,17,20,.035)}
+.nav-link{
+  background:transparent;border:0;border-radius:999px;
+  padding:6px 13px;
+  color:var(--mu);font:500 13px/1 var(--font);
+  white-space:nowrap;
+}
+.nav-link:hover{background:var(--in);color:var(--tx)}
+
+.hdr-right{
+  justify-self:end;
+  display:flex;align-items:center;gap:10px;
+  flex-wrap:nowrap;
+}
+.hdr-sep{width:1px;height:18px;background:var(--ln);flex:none}
+#tbtn{
+  width:34px;height:34px;padding:0;border-radius:999px;
+  display:grid;place-items:center;flex:none;
+  background:transparent;border:1px solid var(--ln);color:var(--mu);
+}
+#tbtn:hover{color:var(--tx);background:var(--in);border-color:var(--ln-hi)}
+
+.acc{
+  display:flex;flex-direction:row;align-items:center;gap:8px;
+  flex-wrap:nowrap;flex:none;
+}
+.acc img{
+  width:32px;height:32px;border-radius:50%;
+  object-fit:cover;display:block;flex:none;
+  border:1.5px solid var(--ln-hi);
+}
+#glogin{
+  display:inline-flex;align-items:center;gap:7px;
+  height:34px;padding:0 13px;border-radius:999px;
+  background:var(--pn-solid);border:1px solid var(--ln-hi);
+  font-size:13px;font-weight:600;white-space:nowrap;
+}
+#glogin:hover{border-color:var(--ac-line);background:var(--ac-soft)}
+#gmsg{
+  font-size:12px;line-height:1;color:var(--mu);
+  white-space:nowrap;max-width:140px;overflow:hidden;text-overflow:ellipsis;
+}
+#gmsg:empty{display:none}
+
+/* Hero editorial */
+.hero{text-align:center;max-width:780px;margin:0 auto 28px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:var(--ac-soft);
+  border:1px solid var(--ac-line);
+  color:var(--ac2);
+  font-size:12px;font-weight:600;letter-spacing:.01em;
+  margin-bottom:20px;
+}
+.pulse-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--ac);
+  box-shadow:0 0 0 0 rgba(255,106,0,.7);
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(255,106,0,.6)}
+  70%{box-shadow:0 0 0 8px rgba(255,106,0,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,106,0,0)}
+}
+.hero h1{
+  margin:0 0 14px;
+  font-size:clamp(30px,5.2vw,52px);
+  font-weight:800;
+  letter-spacing:-.04em;
+  line-height:1.08;
+}
+.hero .grad{
+  background:linear-gradient(110deg,#FF6A00 10%,#ffb066 65%,#FF6A00 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.hero p{
+  margin:0 auto;
+  max-width:60ch;
+  font-size:clamp(15px,1.8vw,17px);
+  line-height:1.6;
+  color:var(--mu);
+}
+
+/* Barra principal de añadir canción */
+.add-card{
+  max-width:860px;margin:0 auto 24px;
+  padding:10px;
+  border-radius:20px;
+  background:var(--pn);
+  border:1px solid var(--ln-hi);
+  box-shadow:var(--shadow-lg);
+  transition:border-color .2s,box-shadow .2s;
+}
+.add-card:focus-within{
+  border-color:var(--ac-line);
+  box-shadow:0 0 0 4px var(--ac-soft),var(--shadow-lg);
+}
+.add{display:grid;grid-template-columns:1.7fr 1fr auto;gap:8px;align-items:center}
+.url-wrap{position:relative;display:flex;align-items:center}
+.url-ico{position:absolute;left:13px;color:var(--mu);pointer-events:none;display:grid}
+#url{padding:13px 14px 13px 40px;font-size:14.5px;border-radius:13px;background:var(--bg2);border-color:transparent}
+#nm{padding:13px 14px;font-size:14.5px;border-radius:13px;background:var(--bg2);border-color:transparent}
+#load{padding:13px 22px;border-radius:13px;font-size:14.5px;white-space:nowrap}
+#lmsg{text-align:center;min-height:18px;margin-top:6px;font-size:12.5px}
+#lmsg:empty{min-height:0;margin-top:0}
+
+/* Biblioteca */
+.lib-head{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin:36px 0 14px;
+}
+.lib-head h2{margin:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--mu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px;margin:0 0 22px}
+.song{
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  cursor:pointer;
+  box-shadow:var(--shadow-sm);
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),border-color .22s,box-shadow .22s;
+}
+.song:hover{
+  transform:translateY(-4px);
+  border-color:var(--ac-line);
+  box-shadow:0 20px 38px -16px rgba(0,0,0,.55),0 0 0 1px var(--ac-soft);
+}
+.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.song:hover .thumb img{transform:scale(1.05)}
+.thumb::after{
+  content:"";
+  position:absolute;inset:0;
+  background:
+    radial-gradient(circle at center,rgba(255,106,0,.92) 0 22px,rgba(255,106,0,0) 23px),
+    linear-gradient(to top,rgba(0,0,0,.62),transparent 55%);
+  opacity:0;
+  transition:opacity .22s;
+}
+.thumb::before{
+  content:"";
+  position:absolute;left:50%;top:50%;z-index:2;
+  margin:-7px 0 0 -4px;
+  border-style:solid;border-width:7px 0 7px 13px;
+  border-color:transparent transparent transparent #111;
+  opacity:0;transform:scale(.85);
+  transition:opacity .22s,transform .22s;
+}
+.song:hover .thumb::after,.song:hover .thumb::before{opacity:1;transform:scale(1)}
+.song .in{padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.song b{font-weight:700;font-size:14.5px;line-height:1.35;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.pill{
+  font:500 11.5px/1 var(--mono);
+  padding:5px 9px;border-radius:999px;
+  background:var(--in);border:1px solid var(--ln);
+  color:var(--mu);
+}
+.song .bt{display:flex;gap:4px;margin:auto -6px -4px auto;padding-top:6px}
+.song .bt button{background:transparent;border-color:transparent;color:var(--mu);padding:5px 9px;font-size:12px}
+.song .bt button:hover{color:var(--tx);background:var(--in)}
+.song .bt button.del:hover{color:var(--danger)}
+
+.empty{
+  grid-column:1/-1;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  text-align:center;
+  padding:48px 24px;
+  border-radius:18px;
+  border:1px dashed var(--ln-hi);
+  background:var(--pn);
+}
+.empty-ico{
+  width:52px;height:52px;border-radius:16px;
+  display:grid;place-items:center;
+  background:var(--ac-soft);border:1px solid var(--ac-line);
+  color:var(--ac);margin-bottom:4px;
+}
+.empty strong{font-size:15px;font-weight:700;color:var(--tx)}
+
+.foot{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  padding:12px 16px;
+  border-radius:14px;
+  background:var(--pn);
+  border:1px solid var(--ln);
+}
+.foot .mu{margin-left:auto}
+
+/* ==================== SECCIONES SEO (BENTO) ==================== */
+.seo{margin-top:80px;padding-top:48px;border-top:1px solid var(--ln)}
+.seo section{margin-bottom:68px}
+.sec-eyebrow{
+  display:inline-block;
+  font:600 11.5px/1 var(--mono);
+  text-transform:uppercase;letter-spacing:.1em;
+  color:var(--ac2);
+  margin-bottom:10px;
+}
+.seo h2{
+  margin:0 0 12px;
+  font-size:clamp(22px,3vw,30px);
+  font-weight:800;
+  letter-spacing:-.035em;
+  line-height:1.15;
+}
+.seo>.section-lead,.seo section>p{color:var(--mu);max-width:66ch;margin:0;font-size:15px;line-height:1.65}
+
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:26px}
+.feat{
+  position:relative;overflow:hidden;
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:var(--r-lg);
+  padding:24px;
+  display:flex;flex-direction:column;gap:10px;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .22s,transform .22s;
+}
+.feat:hover{border-color:var(--ln-hi);transform:translateY(-2px)}
+.f-wide{grid-column:span 7}
+.f-narrow{grid-column:span 5}
+.f-ico{
+  width:42px;height:42px;border-radius:12px;
+  display:grid;place-items:center;
+  background:var(--ac-soft);
+  border:1px solid var(--ac-line);
+  color:var(--ac);
+  margin-bottom:4px;
+}
+.feat h3{margin:0;font-size:17px;font-weight:700;letter-spacing:-.02em;color:var(--tx)}
+.feat p{margin:0;font-size:13.5px;line-height:1.6;color:var(--mu)}
+
+/* Mini-ilustraciones CSS puras dentro del Bento */
+.mini-tl{display:flex;gap:4px;margin-top:auto;padding-top:16px}
+.mini-tl span{
+  flex:1;height:30px;border-radius:8px;
+  display:flex;align-items:center;padding:0 10px;
+  font:600 11px/1 var(--mono);color:var(--tx);
+  border:1px solid rgba(255,106,0,.22);
+}
+.mini-tl .s1{background:rgba(255,106,0,.18);flex:1.2}
+.mini-tl .s2{background:rgba(255,106,0,.38);flex:1}
+.mini-tl .s3{background:rgba(255,106,0,.62);flex:1.4;color:#111;border-color:var(--ac)}
+.mini-tl .s4{background:rgba(255,106,0,.28);flex:.9}
+
+.mini-loop{
+  display:flex;align-items:center;gap:8px;
+  margin-top:auto;padding-top:16px;
+}
+.lp-pill{
+  flex:1;display:flex;align-items:center;justify-content:space-between;
+  padding:8px 12px;border-radius:10px;
+  background:var(--ac-soft);border:1px solid var(--ac-line);
+  font:600 11.5px/1 var(--mono);color:var(--tx);
+}
+.lp-bar{flex:1;height:2px;margin:0 10px;background:repeating-linear-gradient(to right,var(--ac) 0 6px,transparent 6px 10px)}
+
+.mini-tab{
+  margin-top:auto;padding:10px 12px;border-radius:10px;
+  background:var(--bg2);border:1px solid var(--ln);
+  font:500 12px/1.55 var(--mono);color:var(--mu);
+  white-space:pre;overflow:hidden;
+}
+.mini-tab strong{color:var(--ac2);font-weight:600}
+
+.mini-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px}
+.kitem{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 10px 5px 5px;border-radius:9px;
+  background:var(--bg2);border:1px solid var(--ln);
+  font-size:12px;color:var(--mu);
+}
+
+/* Pasos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0;list-style:none;margin:26px 0 0}
+.steps li{
+  position:relative;
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:var(--r-lg);
+  padding:22px;
+  font-size:13.5px;line-height:1.6;color:var(--mu);
+  box-shadow:var(--shadow-sm);
+}
+.step-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:10px;
+  background:var(--ac-soft);border:1px solid var(--ac-line);
+  color:var(--ac2);font:700 13px/1 var(--mono);
+  margin-bottom:14px;
+}
+.steps strong{display:block;color:var(--tx);margin-bottom:6px;font-size:16px;font-weight:700;letter-spacing:-.02em}
+
+/* Instrumentos */
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.tags li{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:999px;
+  padding:10px 16px;
+  font-size:13.5px;font-weight:600;color:var(--tx);
+  box-shadow:var(--shadow-sm);
+  transition:border-color .18s,transform .18s;
+}
+.tags li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ac);opacity:.85}
+.tags li:hover{border-color:var(--ac-line);transform:translateY(-2px)}
+
+/* FAQ */
+.faq-list{margin-top:24px;display:flex;flex-direction:column;gap:10px;max-width:860px}
+.faq details{
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:14px;
+  padding:0 18px;
+  transition:border-color .2s,background .2s;
+}
+.faq details[open]{border-color:var(--ac-line);box-shadow:var(--shadow-sm)}
+.faq summary{
+  list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 0;
+  cursor:pointer;font-weight:700;font-size:15px;color:var(--tx);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";
+  flex:none;width:26px;height:26px;border-radius:8px;
+  display:grid;place-items:center;
+  background:var(--in);border:1px solid var(--ln);
+  font:500 16px/1 var(--mono);color:var(--mu);
+  transition:transform .22s,background .2s,color .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--ac-soft);color:var(--ac);border-color:var(--ac-line)}
+.faq details p{margin:0 0 16px;font-size:14px;line-height:1.65;color:var(--mu)}
+
+/* Footer */
+.site-foot{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;
+  padding-top:24px;border-top:1px solid var(--ln);
+  font-size:13px;color:var(--mu);
+}
+.foot-brand{display:flex;align-items:center;gap:10px}
+.foot-brand .logo{width:22px;height:22px;border-radius:6px}
+.site-foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.site-foot a{color:var(--mu);text-decoration:none;transition:color .15s}
+.site-foot a:hover{color:var(--tx)}
+
+/* ==================== VISTA REPRODUCTOR (DAW) ==================== */
+.top{
+  position:sticky;top:0;z-index:30;
+  display:flex;gap:10px;align-items:center;
+  padding:10px 22px;
+  background:var(--glass);
+  border-bottom:1px solid var(--ln);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.top input{
+  flex:1;background:transparent;border-color:transparent;
+  font-size:16px;font-weight:700;letter-spacing:-.02em;padding:8px 10px;
+}
+.top input:hover{background:var(--in);border-color:var(--ln)}
+.top input:focus{background:var(--in);border-color:var(--ac)}
+
+.main{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:22px;padding:22px 24px 36px;max-width:1440px;margin:0 auto;align-items:start}
+
+#vbox{
+  position:relative;aspect-ratio:16/9;background:#000;color:#999;
+  border-radius:16px;overflow:hidden;
+  display:grid;place-items:center;text-align:center;padding:12px;
+  border:1px solid var(--ln-hi);
+  box-shadow:var(--shadow-lg);
+}
 #vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #shield{position:absolute;inset:0;cursor:pointer}
-#banner{margin-top:14px;padding:14px 16px;min-height:56px;background:var(--pn);border:1px solid var(--ln);border-radius:12px;white-space:pre-wrap;overflow-x:auto;font:13px/1.6 ui-monospace,Menlo,Consolas,monospace}
-#tl{position:relative;height:56px;margin-top:14px;background:var(--in);border-radius:10px;overflow:hidden;cursor:pointer}
+
+#banner{
+  position:relative;
+  margin-top:14px;padding:28px 18px 15px;min-height:68px;
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-left:3px solid var(--ac);
+  border-radius:14px;
+  white-space:pre-wrap;overflow-x:auto;
+  font:500 13.5px/1.6 var(--mono);
+  box-shadow:var(--shadow-sm);
+}
+#banner::before{
+  content:"NOTA ACTIVA";
+  position:absolute;left:18px;top:9px;
+  font:700 10px/1 var(--mono);letter-spacing:.12em;
+  color:var(--ac2);
+}
+
+#tl{
+  position:relative;height:62px;margin-top:14px;
+  background:var(--bg2);
+  border:1px solid var(--ln-hi);
+  border-radius:12px;
+  overflow:hidden;cursor:pointer;
+  box-shadow:inset 0 2px 10px rgba(0,0,0,.35);
+}
 #tlc{position:absolute;inset:0}
-.seg{position:absolute;top:0;height:38px;font-size:11px;font-weight:600;color:var(--tx);padding:5px 8px;overflow:hidden;white-space:nowrap;border-right:1px solid var(--pn)}
-.dot{position:absolute;bottom:9px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--tx)}
-.lp{position:absolute;top:0;bottom:0;background:rgba(255,106,0,.18);border-left:2px solid var(--ac);border-right:2px solid var(--ac)}
-#head{position:absolute;top:0;bottom:0;width:2px;background:var(--ac);pointer-events:none}
-.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding:10px 14px;background:var(--pn);border:1px solid var(--ln);border-radius:12px}
+.seg{
+  position:absolute;top:0;height:42px;
+  font:600 11px/1 var(--mono);
+  color:var(--tx);
+  padding:8px 8px;
+  overflow:hidden;white-space:nowrap;
+  border-right:1px solid var(--bg);
+  border-top:2px solid rgba(255,148,71,.45);
+}
+:root[data-theme="dark"] .seg{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.dot{
+  position:absolute;bottom:8px;width:8px;height:8px;margin-left:-4px;
+  border-radius:50%;background:var(--tx);
+  box-shadow:0 0 0 2px var(--bg2),0 0 8px rgba(255,255,255,.35);
+}
+.lp{
+  position:absolute;top:0;bottom:0;
+  background:rgba(255,106,0,.18);
+  border-left:2px solid var(--ac);
+  border-right:2px solid var(--ac);
+  box-shadow:inset 0 0 18px rgba(255,106,0,.22);
+}
+#head{
+  position:absolute;top:0;bottom:0;width:2px;
+  background:var(--ac);pointer-events:none;
+  box-shadow:0 0 12px var(--ac);
+}
+#head::before{
+  content:"";
+  position:absolute;top:-1px;left:-4px;
+  width:10px;height:10px;border-radius:50%;
+  background:var(--ac);
+  box-shadow:0 0 0 2px var(--bg),0 0 10px var(--ac);
+}
+
+.hints{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;
+  margin-top:10px;font-size:12px;color:var(--mu);
+}
+.hints span{display:inline-flex;align-items:center;gap:5px}
+
+.bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  margin-top:14px;padding:12px 14px;
+  background:var(--pn);
+  border:1px solid var(--ln-hi);
+  border-radius:16px;
+  box-shadow:var(--shadow-sm);
+}
 .sp{flex:1}
-#time{font-variant-numeric:tabular-nums}
-#mn,#pl{width:32px;height:32px;padding:0;border-radius:50%}
-#spd{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
-.card{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:16px;margin-bottom:16px}
-h3{margin:0 0 10px;font-size:14px;font-weight:600}
-.row{display:grid;grid-template-columns:74px 64px 1fr 30px 30px;gap:6px;margin-bottom:6px;align-items:center}
-.nrow{display:grid;grid-template-columns:52px 1fr 30px;gap:6px;margin-bottom:8px;align-items:start}
+#time{font:600 12.5px/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--mu);min-width:92px}
+.vol{display:flex;align-items:center;gap:4px;padding:3px 10px 3px 4px;border-radius:999px;background:var(--in);border:1px solid var(--ln)}
+#mute{width:30px;height:30px;padding:0;border-radius:50%;background:transparent;border-color:transparent;display:grid;place-items:center;color:var(--mu)}
+#mute:hover{color:var(--tx);background:transparent}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;
+  width:84px;height:5px;padding:0;border:0;border-radius:999px;
+  background:linear-gradient(to right,var(--ac) var(--p,100%),var(--ln-hi) var(--p,100%));
+  cursor:pointer;
+}
+input[type=range]:focus{box-shadow:none}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:2px solid var(--ac);box-shadow:0 2px 6px rgba(0,0,0,.45);
+}
+input[type=range]::-moz-range-thumb{
+  width:14px;height:14px;border-radius:50%;
+  background:#fff;border:2px solid var(--ac);box-shadow:0 2px 6px rgba(0,0,0,.45);
+}
+.grp{
+  display:inline-flex;align-items:center;gap:3px;
+  padding:3px;border-radius:11px;
+  background:var(--bg2);border:1px solid var(--ln);
+}
+.grp button{border-color:transparent;background:transparent;padding:7px 11px;border-radius:8px;font-weight:600}
+.grp button:hover{background:var(--in)}
+.grp button.on{background:linear-gradient(135deg,var(--ac),#ff852d);color:var(--onac)}
+#ab{font:600 11.5px/1 var(--mono);color:var(--ac2);padding:0 4px}
+#ab:empty{display:none}
+#mn,#pl{width:30px;height:30px;padding:0;border-radius:8px;font-size:16px;font-weight:700;display:grid;place-items:center}
+#spd{min-width:54px;text-align:center;font:700 13px/1 var(--mono);font-variant-numeric:tabular-nums}
+#real{font:500 11.5px/1 var(--mono);color:var(--mu)}
+#real:empty{display:none}
+#auto{font-weight:600;padding:8px 13px}
+
+/* Tarjetas panel derecho */
+.card{
+  background:var(--pn);
+  border:1px solid var(--ln);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:16px;
+  box-shadow:var(--shadow-sm);
+}
+aside .card h3{
+  margin:0 0 8px;
+  font-size:12px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.09em;
+  color:var(--tx);
+  display:flex;align-items:center;gap:8px;
+}
+aside .card h3::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.row{display:grid;grid-template-columns:76px 66px 1fr 30px 30px;gap:6px;margin-bottom:6px;align-items:center}
+.row input{padding:7px 8px;font-size:13px}
+.row input[data-k="t"],.row input[data-k="s"],.row input[data-k="b"]{font-family:var(--mono);font-size:12.5px}
+.nrow{
+  display:grid;grid-template-columns:56px 1fr 30px;gap:7px;
+  margin-bottom:8px;align-items:start;
+  padding:6px;border-radius:11px;border:1px solid transparent;
+  transition:background .18s,border-color .18s;
+}
+.nrow button[data-a="go"]{
+  padding:7px 0;font:600 11.5px/1 var(--mono);
+  background:var(--in);border:1px solid var(--ln);color:var(--ac2);border-radius:8px;
+}
+.nrow.act{background:var(--ac-soft);border-color:var(--ac-line)}
 .nrow.act textarea{border-color:var(--ac)}
-.row button,.nrow button{padding:6px 0;border-color:transparent;color:var(--mu)}
-.row button:hover,.nrow button:hover{color:var(--tx)}
-.lib{max-width:1040px;margin:0 auto;padding:40px 24px}
-.brand{display:flex;align-items:center;gap:14px;margin-bottom:28px}
-.brand .logo{width:42px;height:42px}
-.brand h1{margin:0;font-size:24px;font-weight:650;letter-spacing:-.02em;line-height:1.2}
-.brand p{margin:0}
-.add{display:grid;grid-template-columns:1.6fr 1fr auto;gap:8px}
-@media(max-width:700px){.add{grid-template-columns:1fr}.lib{padding:24px 14px}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:24px 0}
-.song{background:var(--pn);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,border-color .15s}
-.song:hover{transform:translateY(-2px);border-color:var(--ac)}
-.song img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;display:block}
-.song .in{padding:12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.song b{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.song .bt{display:flex;gap:2px;margin:6px -8px -6px auto}
-.song .bt button{border-color:transparent;color:var(--mu);padding:4px 8px;font-size:13px}
-.song .bt button:hover{color:var(--tx)}
-.empty{grid-column:1/-1;text-align:center;padding:56px 0}
+.row button[data-a],.nrow button[data-a="del"]{padding:6px 0;background:transparent;border-color:transparent;color:var(--mu)}
+.row button[data-a]:hover{color:var(--tx);background:var(--in)}
+.row button[data-a="del"]:hover,.nrow button[data-a="del"]:hover{color:var(--danger)}
+.bulk{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px;
+  margin:14px 0 4px;padding-top:14px;border-top:1px solid var(--ln);
+}
+.bulk input{width:76px;font-family:var(--mono)}
+.bulk select{width:auto}
+.bulk #bgo{flex:1 1 100%;margin-top:4px;font-weight:600}
+#addp,#addn{background:var(--ac-soft);border-color:var(--ac-line);color:var(--ac2);font-weight:700}
+#addp:hover,#addn:hover{background:var(--ac);color:var(--onac);border-color:var(--ac)}
+
+/* Modos Cine y Sin panel */
 .main.nopanel{grid-template-columns:minmax(0,1fr);max-width:1800px;padding-top:16px}
 .main.nopanel aside{display:none}
 .main.nopanel>div:first-child{display:flex;flex-direction:column;width:100%;max-width:max(640px,calc((100vh - 280px)*16/9));margin:0 auto}
 .main.nopanel #msg{order:1}
-.main.nopanel>div:first-child>.mu{order:8}
+.main.nopanel>div:first-child>.hints{order:8}
 .main.nopanel #banner{order:9}
-#pbtn{display:flex;align-items:center;gap:8px;white-space:nowrap}
-#pbtn[aria-pressed="true"]{border-color:var(--ac)}
-@media(max-width:600px){#pbtn span,#cbtn span{display:none}}
-#cbtn{display:flex;align-items:center;gap:8px;white-space:nowrap}
-#cbtn[aria-pressed="true"]{border-color:var(--ac)}
-#vnote{position:absolute;left:14px;top:14px;max-width:min(70%,640px);padding:8px 12px;background:rgba(0,0,0,.72);color:#fff;border-radius:8px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow:hidden;pointer-events:none;text-align:left}
+
+#pbtn,#cbtn{display:flex;align-items:center;gap:8px;white-space:nowrap;font-weight:600}
+#pbtn[aria-pressed="true"],#cbtn[aria-pressed="true"]{background:var(--ac-soft);border-color:var(--ac-line);color:var(--ac2)}
+
+#vnote{
+  position:absolute;left:16px;top:16px;max-width:min(72%,640px);
+  padding:9px 14px;
+  background:rgba(9,9,11,.78);
+  border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  color:#fff;border-radius:10px;
+  font:13px/1.55 var(--mono);
+  white-space:pre-wrap;overflow:hidden;pointer-events:none;text-align:left;
+}
 #vnote:empty,.main:not(.cine) #vnote{display:none}
-.main.cine{grid-template-columns:minmax(0,1fr);max-width:none;padding:12px 20px 24px}
+
+.main.cine{grid-template-columns:minmax(0,1fr);max-width:none;padding:12px 20px 28px}
 .main.cine>div:first-child{display:flex;flex-direction:column;width:100%;max-width:none;margin:0}
 .main.cine #vbox{aspect-ratio:auto;width:100%;height:min(calc((100vw - 40px)*.5625),calc(100vh - 100px));min-height:360px}
 .main.cine #msg{order:1}
-.main.cine>div:first-child>.mu{order:8}
+.main.cine>div:first-child>.hints{order:8}
 .main.cine #banner{order:9}
 .main.cine aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;align-items:start;margin-top:16px}
 .main.cine aside .card{margin:0}
 .main.nopanel.cine aside{display:none}
-select{background:var(--in);color:var(--tx);border:1px solid transparent;border-radius:8px;padding:7px 8px;font:inherit;cursor:pointer}
-select:focus{outline:none;border-color:var(--ac)}
-.bulk{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 4px;padding-top:12px;border-top:1px solid var(--ln)}
-.bulk input{width:70px}
-.bulk #bgo{flex:1 1 100%}
-.vol{display:flex;align-items:center;gap:4px}
-#mute{width:32px;height:32px;padding:0;border-radius:50%;border-color:transparent;display:grid;place-items:center;color:var(--mu)}
-#mute:hover{color:var(--tx)}
-input[type=range]{width:84px;padding:0;background:transparent;border:0;accent-color:var(--ac);cursor:pointer}
-.foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.acc{margin-left:auto;text-align:right}
-#glogin{display:inline-flex;align-items:center;gap:8px;background:var(--pn);border-radius:999px;padding:8px 16px}
-#glogin:hover{border-color:var(--ac)}
-@media(max-width:600px){.brand{flex-wrap:wrap}.acc{margin:0;width:100%;text-align:left}}
+
+/* Responsive */
+@media(max-width:980px){
+  .main{grid-template-columns:1fr;padding:14px;gap:16px}
+}
+@media(max-width:860px){
+  .f-wide,.f-narrow{grid-column:span 12}
+  .steps{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+  .brand-in{display:flex;justify-content:space-between}
+  .top-nav{display:none}
+}
+@media(max-width:720px){
+  .lib>main{padding:28px 14px 0}
+  .lib>.site-foot{width:calc(100% - 28px)}
+  .brand-in{padding:0 14px;height:56px}
+  .add{grid-template-columns:1fr}
+  .foot .mu{margin-left:0;width:100%}
+  .top{padding:10px 14px}
+  .sp{display:none}
+}
+@media(max-width:600px){
+  #pbtn span,#cbtn span,#glogin span{display:none}
+  #glogin{width:34px;padding:0;justify-content:center}
+  #gmsg{max-width:96px}
+  .bar{gap:8px;padding:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
-<div id="lib" class="lib"><div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><div><h1>timesound</h1><p class="mu">Tu biblioteca de práctica</p></div>
- <div class="acc">
-  <button id="glogin"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Continuar con Google</span></button>
-  <div id="gmsg" class="mu"></div>
- </div>
+<div id="lib" class="lib">
+ <header class="brand">
+  <div class="brand-in">
+   <button type="button" class="brand-id" data-scroll="top" aria-label="timesound, volver arriba">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg>
+    <span class="brand-name">timesound</span>
+   </button>
+
+   <nav class="top-nav" aria-label="Navegación principal">
+    <button type="button" class="nav-link" data-scroll=".lib-head">Biblioteca</button>
+    <button type="button" class="nav-link" data-scroll="#sec-feat">Funciones</button>
+    <button type="button" class="nav-link" data-scroll="#sec-faq">Preguntas</button>
+   </nav>
+
+   <div class="hdr-right">
+    <button id="tbtn" type="button" aria-label="Cambiar a modo claro" title="Cambiar a modo claro"></button>
+    <span class="hdr-sep" aria-hidden="true"></span>
+    <div class="acc">
+     <button id="glogin"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Continuar con Google</span></button>
+     <div id="gmsg" class="mu"></div>
+    </div>
+   </div>
+  </div>
+ </header>
+
+ <main>
+  <div class="hero">
+   <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Gratis · Directo en tu navegador</span>
+   <h1>Aprende a tocar <span class="grad">cualquier instrumento</span> con YouTube</h1>
+   <p>Crea bucles A-B, programa cambios de velocidad automáticos por tramos y añade notas o tablaturas en el segundo exacto de cada canción.</p>
+  </div>
+
+  <div class="add-card">
+   <div class="add">
+    <div class="url-wrap">
+     <span class="url-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+     <label for="url" class="sr-only">Enlace de YouTube</label>
+     <input id="url" placeholder="Pega un enlace de YouTube…">
+    </div>
+    <label for="nm" class="sr-only">Nombre de la canción (opcional)</label>
+    <input id="nm" placeholder="Nombre (opcional)">
+    <button id="load" class="on">Añadir canción</button>
+   </div>
+   <div id="lmsg" class="mu"></div>
+  </div>
+
+  <div class="lib-head">
+   <h2>Tu biblioteca</h2>
+  </div>
+  <div id="grid" class="grid"></div>
+  <div class="foot">
+   <button id="exp">Exportar copia</button>
+   <button id="imp">Importar copia</button>
+   <input id="file" type="file" accept=".json" hidden>
+   <span class="mu">Las canciones se guardan en este navegador. Haz una copia de vez en cuando.</span>
+  </div>
+
+  <div class="seo">
+   <section aria-labelledby="sec-feat">
+    <span class="sec-eyebrow">Herramientas de estudio</span>
+    <h2 id="sec-feat">Todo lo que necesitas para sacar canciones a tu ritmo</h2>
+    <p>Aprender un solo, un riff o un pasaje complejo cuesta menos cuando puedes repetir exactamente el compás que se resiste y subir el tempo poco a poco. timesound transforma cualquier enlace de YouTube (vídeos normales, Shorts o directos) en una herramienta de estudio musical.</p>
+
+    <div class="bento">
+     <article class="feat f-wide">
+      <div class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></div>
+      <h3>Puntos de velocidad automáticos</h3>
+      <p>Define velocidades entre el 25 % y el 200 % en cada tramo de la canción. Al reproducir, el ritmo cambia solo según tu línea de tiempo visual. Incluso puedes ajustar todas las velocidades iguales en bloque.</p>
+      <div class="mini-tl" aria-hidden="true">
+       <span class="s1">65%</span><span class="s2">80%</span><span class="s3">100%</span><span class="s4">75%</span>
+      </div>
+     </article>
+
+     <article class="feat f-narrow">
+      <div class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div>
+      <h3>Bucle A-B de precisión</h3>
+      <p>Marca el inicio (A) y el final (B) del pasaje difícil para repetirlo en ciclo continuo sin quitar las manos de tu instrumento hasta dominarlo.</p>
+      <div class="mini-loop" aria-hidden="true">
+       <div class="lp-pill"><span>A 01:12</span><span class="lp-bar"></span><span>B 01:48</span></div>
+      </div>
+     </article>
+
+     <article class="feat f-narrow">
+      <div class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
+      <h3>Notas y tablaturas sincronizadas</h3>
+      <p>Guarda acordes, digitaciones, recordatorios o trozos de tablatura vinculados a un segundo exacto. Aparecen bajo el vídeo o superpuestos en pantalla en modo cine.</p>
+      <div class="mini-tab" aria-hidden="true"><strong>0:42</strong>  e|--5h7--8p7--5--|
+      B|-------8----5--|</div>
+     </article>
+
+     <article class="feat f-wide">
+      <div class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></svg></div>
+      <h3>Atajos de teclado y modo cine</h3>
+      <p>Pausa con Espacio, retrocede 1 s o 5 s con las flechas, silencia con M, oculta el panel con P o activa la vista ampliada con T para ver mejor las manos del profesor.</p>
+      <div class="mini-keys" aria-hidden="true">
+       <span class="kitem"><kbd>Espacio</kbd>Pausa</span>
+       <span class="kitem"><kbd>←</kbd><kbd>→</kbd>5 s</span>
+       <span class="kitem"><kbd>Mayús</kbd>+<kbd>←</kbd>1 s</span>
+       <span class="kitem"><kbd>M</kbd>Silencio</span>
+       <span class="kitem"><kbd>P</kbd>Panel</span>
+       <span class="kitem"><kbd>T</kbd>Cine</span>
+      </div>
+     </article>
+    </div>
+   </section>
+
+   <section aria-labelledby="sec-how">
+    <span class="sec-eyebrow">Flujo de práctica</span>
+    <h2 id="sec-how">Cómo empezar a practicar en tres pasos</h2>
+    <ol class="steps">
+     <li><span class="step-num">01</span><strong>Pega tu vídeo de YouTube</strong>Añade una lección, un cover, una backing track o la canción original que quieras aprender.</li>
+     <li><span class="step-num">02</span><strong>Divide los tramos difíciles</strong>Coloca puntos de velocidad más lentos en solos o cambios rápidos, y crea un bucle A-B en el fragmento que estés estudiando.</li>
+     <li><span class="step-num">03</span><strong>Añade notas y practica</strong>Apunta acordes, métricas o tablaturas en el tiempo exacto y guarda tu copia de seguridad o sincroniza con tu cuenta.</li>
+    </ol>
+   </section>
+
+   <section aria-labelledby="sec-inst">
+    <span class="sec-eyebrow">Multiinstrumento</span>
+    <h2 id="sec-inst">Un espacio de estudio para cualquier instrumento</h2>
+    <p>No importa si estás empezando desde cero o preparando repertorio avanzado: las herramientas de tempo, repetición y anotación se adaptan a tu rutina de ensayo.</p>
+    <ul class="tags">
+     <li>Guitarra acústica y eléctrica</li>
+     <li>Piano y teclados</li>
+     <li>Bajo eléctrico</li>
+     <li>Batería y percusión</li>
+     <li>Violín y cuerda</li>
+     <li>Ukelele</li>
+     <li>Saxofón y viento</li>
+     <li>Canto y técnica vocal</li>
+    </ul>
+   </section>
+
+   <section class="faq" aria-labelledby="sec-faq">
+    <span class="sec-eyebrow">Dudas habituales</span>
+    <h2 id="sec-faq">Preguntas frecuentes</h2>
+    <div class="faq-list">
+     <details>
+      <summary>¿Qué instrumentos puedo practicar con timesound?</summary>
+      <p>Sirve para cualquier instrumento: guitarra acústica o eléctrica, piano, bajo, batería, violín, saxofón, ukelele, flauta o canto. Funciona con cualquier vídeo de YouTube que permita reproducción incrustada.</p>
+     </details>
+     <details>
+      <summary>¿Cómo funcionan los puntos de velocidad automáticos?</summary>
+      <p>Puedes marcar un segundo concreto y asignar una velocidad entre el 25 % y el 200 %. Cuando llega ese punto, timesound cambia automáticamente el ritmo del vídeo hasta el siguiente marcador. También permite cambiar varias velocidades en bloque.</p>
+     </details>
+     <details>
+      <summary>¿Dónde se guardan mis canciones, bucles y notas?</summary>
+      <p>Tu biblioteca se guarda directamente en tu navegador. Además, puedes exportar e importar copias de seguridad en formato JSON en cualquier momento o iniciar sesión con Google para sincronizar tu práctica.</p>
+     </details>
+     <details>
+      <summary>¿Por qué YouTube redondea algunas velocidades o no carga un vídeo?</summary>
+      <p>El reproductor oficial de YouTube puede ajustar valores poco habituales a los saltos de velocidad que admite y bloquear la carga si el propietario del canal ha desactivado la inserción en webs externas.</p>
+     </details>
+     <details>
+      <summary>¿Hace falta instalar algún programa o pagar?</summary>
+      <p>No. timesound funciona gratis directamente desde el navegador en ordenador y móvil, sin descargas ni instalaciones.</p>
+     </details>
+    </div>
+   </section>
+  </div>
+ </main>
+
+ <footer class="site-foot">
+  <div class="foot-brand">
+   <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg>
+   <span>© 2026 timesound — Práctica musical con YouTube</span>
+  </div>
+  <nav aria-label="Enlaces legales">
+   <a href="/privacidad.html">Privacidad</a>
+   <a href="/sitemap.xml">Mapa del sitio</a>
+  </nav>
+ </footer>
 </div>
- <div class="card"><div class="add"><input id="url" placeholder="Enlace de YouTube"><input id="nm" placeholder="Nombre (opcional)"><button id="load" class="on">Añadir canción</button></div><div id="lmsg" class="mu" style="min-height:18px"></div></div>
- <div id="grid" class="grid"></div>
- <div class="foot"><button id="exp">Exportar copia</button><button id="imp">Importar copia</button><input id="file" type="file" accept=".json" hidden><span class="mu">Las canciones se guardan en este navegador. Haz una copia de vez en cuando.</span></div>
-</div>
+
 <div id="app" hidden>
-<div class="top"><button id="back" class="ghost" title="Volver a la biblioteca"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><span>Biblioteca</span></button><input id="name" placeholder="Nombre de la canción"><button id="cbtn" aria-pressed="false" title="Modo cine (T)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/></svg><span>Cine</span></button><button id="pbtn" aria-pressed="true" title="Mostrar u ocultar puntos y notas (P)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg><span>Puntos y notas</span></button></div>
-<div class="main">
- <div>
-  <div id="vbox">Pega un enlace de YouTube y pulsa Cargar</div>
-  <div id="banner">Aquí verás la nota activa mientras reproduces.</div>
-  <div id="tl"><div id="tlc"></div><div id="head"></div></div>
-  <div class="mu" style="margin-top:4px">Cuanto más intenso el naranja, más rápido el tramo. Los puntos son notas. Atajos: ← → mueven 5 s, Mayús ← → 1 s, ↑ ↓ volumen, M silencio, P panel, T cine, Espacio pausa.</div>
-  <div class="bar">
-   <button id="play" class="pri" title="Reproducir o pausar"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><span id="time" class="mu">0:00 / 0:00</span><span class="vol"><button id="mute" title="Silenciar (M)"></button><input id="vol" type="range" min="0" max="100" step="1" value="100" title="Volumen"></span><span class="sp"></span>
-   <button id="ba" title="Marcar inicio del bucle">A</button><button id="bb" title="Marcar final del bucle">B</button><button id="lp">Bucle</button><span id="ab" class="mu"></span><span class="sp"></span>
-   <button id="mn" title="Bajar la velocidad del tramo actual">−</button><b id="spd">100%</b><button id="pl" title="Subir la velocidad del tramo actual">+</button><span id="real" class="mu"></span>
-   <button id="auto" title="Aplicar los puntos de velocidad automáticamente">Auto</button>
+ <header class="top">
+  <button id="back" class="ghost" title="Volver a la biblioteca"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A00"/><circle cx="32" cy="32" r="20" fill="none" stroke="#111" stroke-width="6"/><rect x="20" y="26" width="6" height="12" rx="3" fill="#111"/><rect x="29" y="20" width="6" height="24" rx="3" fill="#111"/><rect x="38" y="24" width="6" height="16" rx="3" fill="#111"/></svg><span>Biblioteca</span></button>
+  <label for="name" class="sr-only">Nombre de la canción</label>
+  <input id="name" placeholder="Nombre de la canción">
+  <button id="cbtn" aria-pressed="false" title="Modo cine (T)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/></svg><span>Cine</span></button>
+  <button id="pbtn" aria-pressed="true" title="Mostrar u ocultar puntos y notas (P)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg><span>Puntos y notas</span></button>
+ </header>
+ <div class="main">
+  <div>
+   <div id="vbox">Pega un enlace de YouTube y pulsa Cargar</div>
+   <div id="banner">Aquí verás la nota activa mientras reproduces.</div>
+   <div id="tl"><div id="tlc"></div><div id="head"></div></div>
+   <div class="bar">
+    <button id="play" class="pri" title="Reproducir o pausar" aria-label="Reproducir o pausar"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+    <span id="time">0:00 / 0:00</span>
+    <span class="vol"><button id="mute" title="Silenciar (M)" aria-label="Silenciar o activar sonido"></button><input id="vol" type="range" min="0" max="100" step="1" value="100" title="Volumen" aria-label="Volumen"></span>
+    <span class="sp"></span>
+    <div class="grp">
+     <button id="ba" title="Marcar inicio del bucle">A</button>
+     <button id="bb" title="Marcar final del bucle">B</button>
+     <button id="lp">Bucle</button>
+     <span id="ab"></span>
+    </div>
+    <span class="sp"></span>
+    <div class="grp">
+     <button id="mn" title="Bajar la velocidad del tramo actual" aria-label="Bajar velocidad del tramo actual">−</button>
+     <b id="spd">100%</b>
+     <button id="pl" title="Subir la velocidad del tramo actual" aria-label="Subir velocidad del tramo actual">+</button>
+    </div>
+    <span id="real"></span>
+    <button id="auto" title="Aplicar los puntos de velocidad automáticamente">Auto</button>
+   </div>
+   <div class="hints">
+    <span><kbd>←</kbd><kbd>→</kbd> 5 s</span>
+    <span><kbd>Mayús</kbd><kbd>←</kbd><kbd>→</kbd> 1 s</span>
+    <span><kbd>↑</kbd><kbd>↓</kbd> vol</span>
+    <span><kbd>M</kbd> silencio</span>
+    <span><kbd>P</kbd> panel</span>
+    <span><kbd>T</kbd> cine</span>
+    <span><kbd>Espacio</kbd> pausa</span>
+   </div>
+   <div id="msg" class="mu" style="margin-top:8px;min-height:18px"></div>
   </div>
-  <div id="msg" class="mu" style="margin-top:6px;min-height:18px"></div>
+  <aside>
+   <div class="card">
+    <h3>Puntos de velocidad</h3>
+    <div class="mu" style="margin-bottom:10px">Más naranja = más rápido. YouTube puede redondear valores raros.</div>
+    <div id="pts"></div>
+    <div class="bulk"><span class="mu">Cambiar todos los</span><select id="bfrom" title="Velocidad a cambiar" aria-label="Velocidad a cambiar"></select><span class="mu">a</span><input id="bto" type="number" min="25" max="200" step="5" placeholder="nuevo" aria-label="Nueva velocidad"><span class="mu">%</span><button id="bgo">Aplicar</button></div>
+    <div id="bmsg" class="mu" style="min-height:18px;margin-bottom:6px"></div>
+    <button id="addp" style="width:100%;margin-top:4px">Añadir punto aquí</button>
+   </div>
+   <div class="card">
+    <h3>Notas</h3>
+    <label for="ntext" class="sr-only">Escribe una nota o un trozo de tablatura</label>
+    <textarea id="ntext" rows="3" placeholder="Escribe una nota o un trozo de tab"></textarea>
+    <button id="addn" style="width:100%;margin:8px 0 12px">Añadir en 0:00</button>
+    <div id="notes"></div>
+   </div>
+  </aside>
  </div>
- <aside>
-  <div class="card">
-   <h3>Puntos de velocidad</h3>
-   <div class="mu" style="margin-bottom:8px">Desde cada punto, el vídeo va a esa velocidad hasta el siguiente. YouTube puede redondear valores raros.</div>
-   <div id="pts"></div>
-   <div class="bulk"><span class="mu">Cambiar todos los</span><select id="bfrom" title="Velocidad a cambiar"></select><span class="mu">a</span><input id="bto" type="number" min="25" max="200" step="5" placeholder="nuevo"><span class="mu">%</span><button id="bgo">Aplicar</button></div><div id="bmsg" class="mu" style="min-height:18px;margin-bottom:6px"></div>
-   <button id="addp" style="width:100%;margin-top:4px">Añadir punto aquí</button>
-  </div>
-  <div class="card">
-   <h3>Notas</h3>
-   <textarea id="ntext" rows="3" placeholder="Escribe una nota o un trozo de tab"></textarea>
-   <button id="addn" style="width:100%;margin:6px 0 10px">Añadir en 0:00</button>
-   <div id="notes"></div>
-  </div>
- </aside>
 </div>
-</div>
+
 <script>
+const DEFAULT_TITLE='Aprende a tocar cualquier instrumento con YouTube | timesound';
 const $=s=>document.querySelector(s);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -170,11 +1163,31 @@ try{const j=localStorage.getItem('ytp:v2');if(j){LIB=JSON.parse(j);if(!Array.isA
  else for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^ytp:[\w-]{11}$/.test(k))LIB.songs.push(Object.assign(fresh(k.slice(4)),JSON.parse(localStorage.getItem(k))))}}catch(e){}
 let S=null,ifr=null,cur=0,dur=0,playing=false,tick0=0,rate=1,applied=null,ready=false,hs=null,lastN=-2;
 const D=()=>dur||600;
-const PLAY='<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';let lp=null;
-const SPK1='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>',SPK0='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+const PLAY='<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';let lp=null;
+const SPK1='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>',SPK0='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+const SUN='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+const MOON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+let theme='dark';try{theme=localStorage.getItem('ytp:theme')||'dark'}catch(e){}
+function applyTheme(){
+ document.documentElement.dataset.theme=theme;
+ const tc=$('#tc-meta');if(tc)tc.content=theme==='dark'?'#09090b':'#f4f3ef';
+ const b=$('#tbtn');if(b){const lb=theme==='dark'?'Cambiar a modo claro':'Cambiar a modo oscuro';b.setAttribute('aria-label',lb);b.title=lb;b.innerHTML=theme==='dark'?SUN:MOON}
+}
+$('#tbtn').onclick=()=>{theme=theme==='dark'?'light':'dark';try{localStorage.setItem('ytp:theme',theme)}catch(e){}applyTheme()};
+
+document.querySelectorAll('[data-scroll]').forEach(el=>{
+ el.addEventListener('click',()=>{
+  const t=el.dataset.scroll;
+  if(t==='top'){window.scrollTo({top:0,behavior:'smooth'});return}
+  const n=document.querySelector(t);
+  if(n)n.scrollIntoView({behavior:'smooth',block:'start'});
+ });
+});
+
 let vol=100,muted=false,volOk=false;
 try{const v=localStorage.getItem('ytp:vol');if(v!==null)vol=clamp(+v||0,0,100);muted=localStorage.getItem('ytp:mute')==='1'}catch(e){}
-function paintVol(){$('#vol').value=muted?0:vol;$('#mute').innerHTML=(muted||vol===0)?SPK0:SPK1}
+function paintVol(){const val=muted?0:vol;$('#vol').value=val;$('#vol').style.setProperty('--p',val+'%');$('#mute').innerHTML=(muted||vol===0)?SPK0:SPK1}
 function saveVol(){try{localStorage.setItem('ytp:vol',vol);localStorage.setItem('ytp:mute',muted?'1':'0')}catch(e){}}
 function setVol(v){vol=clamp(Math.round(v),0,100);if(vol>0)muted=false;send('setVolume',[vol]);send(muted?'mute':'unMute');saveVol();paintVol()}
 function toggleMute(){muted=!muted;send(muted?'mute':'unMute');saveVol();paintVol()}
@@ -207,23 +1220,23 @@ function openSong(id){
  const s=LIB.songs.find(x=>x.id===id);if(!s){location.hash='';return}
  S=s;S.last=Date.now();save();
  cur=0;dur=0;playing=false;ready=false;applied=null;rate=1;volOk=false;
- $('#lib').hidden=true;$('#app').hidden=false;$('#name').value=S.name;document.title=S.name||'timesound';
- $('#vbox').innerHTML='<iframe id="yt" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube.com/embed/'+S.vid+'?enablejsapi=1&controls=0&rel=0&playsinline=1&modestbranding=1'+(location.protocol.indexOf('http')===0?'&origin='+encodeURIComponent(location.origin):'')+'"></iframe><div id="shield"></div><div id="vnote"></div>';
+ $('#lib').hidden=true;$('#app').hidden=false;$('#name').value=S.name;document.title=(S.name?S.name+' | ':'')+'timesound';
+ $('#vbox').innerHTML='<iframe id="yt" title="Reproductor de YouTube" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube.com/embed/'+S.vid+'?enablejsapi=1&controls=0&rel=0&playsinline=1&modestbranding=1'+(location.protocol.indexOf('http')===0?'&origin='+encodeURIComponent(location.origin):'')+'"></iframe><div id="shield"></div><div id="vnote"></div>';
  ifr=$('#yt');$('#shield').onclick=toggle;
  ifr.onload=()=>{clearInterval(hs);let n=0;hs=setInterval(()=>{
   if(ready||++n>30){clearInterval(hs);if(!ready)msg(location.protocol==='file:'?'YouTube no deja reproducir desde un archivo local. Ábrelo con un servidor, por ejemplo http://localhost:8000.':'El reproductor no responde. Puede que este sitio no permita el vídeo incrustado.');return}
   ifr.contentWindow.postMessage(JSON.stringify({event:'listening',id:1,channel:'widget'}),'*')},500)};
- msg('');render();
+ msg('');render();window.scrollTo({top:0});
 }
 function closeSong(){
  ifr=null;S=null;clearInterval(hs);$('#vbox').innerHTML='';
- $('#app').hidden=true;$('#lib').hidden=false;document.title='timesound';renderLib();
+ $('#app').hidden=true;$('#lib').hidden=false;document.title=DEFAULT_TITLE;renderLib();
 }
 const route=()=>{const id=location.hash.slice(1);if(id)openSong(id);else closeSong()};
 addEventListener('hashchange',route);
 function renderLib(){
  const L=LIB.songs.slice().sort((a,b)=>(b.last||b.added||0)-(a.last||a.added||0));
- $('#grid').innerHTML=L.length?L.map(s=>'<div class="song" data-o="'+s.id+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+s.vid+'/mqdefault.jpg"><div class="in"><b>'+esc(s.name||'Sin título')+'</b><span class="mu">'+s.notes.length+(s.notes.length===1?' nota, ':' notas, ')+s.pts.length+(s.pts.length===1?' punto de velocidad':' puntos de velocidad')+'</span><div class="bt"><button data-r="'+s.id+'">Renombrar</button><button data-d="'+s.id+'">Borrar</button></div></div></div>').join(''):'<div class="mu empty">Aún no tienes canciones. Pega un enlace arriba y pulsa Añadir canción.</div>';
+ $('#grid').innerHTML=L.length?L.map(s=>'<article class="song" data-o="'+s.id+'"><div class="thumb"><img loading="lazy" width="320" height="180" alt="'+(s.name?'Miniatura de '+esc(s.name):'Miniatura del vídeo')+'" src="https://i.ytimg.com/vi/'+s.vid+'/mqdefault.jpg"></div><div class="in"><b>'+esc(s.name||'Sin título')+'</b><div class="meta"><span class="pill">'+s.notes.length+(s.notes.length===1?' nota':' notas')+'</span><span class="pill">'+s.pts.length+(s.pts.length===1?' punto':' puntos')+'</span></div><div class="bt"><button data-r="'+s.id+'">Renombrar</button><button data-d="'+s.id+'" class="del">Borrar</button></div></div></article>').join(''):'<div class="empty"><div class="empty-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><strong>Tu biblioteca está vacía</strong><span class="mu">Pega un enlace de YouTube arriba para crear tu primera sesión de práctica.</span></div>';
  LIB.songs.filter(s=>!s.name).forEach(async s=>{const t=await title(s.vid);if(t){s.name=t;save();if(!S)renderLib()}});
 }
 async function addSong(){
@@ -243,16 +1256,16 @@ function renderTL(){
  $('#tlc').innerHTML=h;
 }
 function renderPts(){
- let h='<div class="row"><span class="mu">inicio</span><input type="number" min="25" max="200" step="5" value="'+S.base+'" data-k="b"><span class="mu">% base</span><span></span><span></span></div>';
+ let h='<div class="row"><span class="mu">inicio</span><input type="number" min="25" max="200" step="5" value="'+S.base+'" data-k="b" aria-label="Velocidad base"><span class="mu">% base</span><span></span><span></span></div>';
  sorted().forEach(p=>{const i=S.pts.indexOf(p);
-  h+='<div class="row"><input value="'+fmt(p.t,1)+'" data-k="t" data-i="'+i+'"><input type="number" min="25" max="200" step="5" value="'+p.s+'" data-k="s" data-i="'+i+'"><input value="'+esc(p.l||'')+'" placeholder="Etiqueta" data-k="l" data-i="'+i+'"><button data-a="go" data-i="'+i+'" title="Ir aquí">▶</button><button data-a="del" data-i="'+i+'" title="Borrar">×</button></div>'});
+  h+='<div class="row"><input value="'+fmt(p.t,1)+'" data-k="t" data-i="'+i+'" aria-label="Tiempo del punto"><input type="number" min="25" max="200" step="5" value="'+p.s+'" data-k="s" data-i="'+i+'" aria-label="Velocidad del punto"><input value="'+esc(p.l||'')+'" placeholder="Etiqueta" data-k="l" data-i="'+i+'" aria-label="Etiqueta del tramo"><button data-a="go" data-i="'+i+'" title="Ir aquí" aria-label="Ir a este punto">▶</button><button data-a="del" data-i="'+i+'" title="Borrar" aria-label="Borrar punto">×</button></div>'});
  $('#pts').innerHTML=h;
  const sp=[...new Set([S.base].concat(S.pts.map(p=>p.s)))].sort((a,b)=>a-b);
  if(!sp.includes(bfrom))bfrom=sp[0];
  $('#bfrom').innerHTML=sp.map(v=>'<option value="'+v+'"'+(v===bfrom?' selected':'')+'>'+v+'%</option>').join('');
 }
 function renderNotes(){
- $('#notes').innerHTML=S.notes.map((n,i)=>'<div class="nrow"><button data-a="go" data-i="'+i+'">'+fmt(n.t)+'</button><textarea rows="2" data-i="'+i+'">'+esc(n.text)+'</textarea><button data-a="del" data-i="'+i+'" title="Borrar">×</button></div>').join('');
+ $('#notes').innerHTML=S.notes.map((n,i)=>'<div class="nrow"><button data-a="go" data-i="'+i+'" aria-label="Ir a '+fmt(n.t)+'">'+fmt(n.t)+'</button><textarea rows="2" data-i="'+i+'" aria-label="Texto de la nota">'+esc(n.text)+'</textarea><button data-a="del" data-i="'+i+'" title="Borrar" aria-label="Borrar nota">×</button></div>').join('');
 }
 function render(){
  lastN=-2;renderTL();renderPts();renderNotes();
@@ -264,7 +1277,7 @@ function paint(t){
  $('#head').style.left=(t/D()*100)+'%';
  if(playing!==lp){lp=playing;$('#play').innerHTML=playing?PAUSE:PLAY}
  const sp=speedAt(t);$('#spd').textContent=Math.round(sp)+'%';
- const real=Math.round(rate*100);$('#real').textContent=Math.abs(real-sp)>1?'(YouTube: '+real+'%)':'';
+ const real=Math.round(rate*100);$('#real').textContent=Math.abs(real-sp)>1?'(YT '+real+'%)':'';
  $('#addn').textContent='Añadir en '+fmt(t);
  let ai=-1;S.notes.forEach((n,i)=>{if(n.t<=t)ai=i});
  if(ai!==lastN){lastN=ai;const vn=$('#vnote');if(vn)vn.textContent=ai>=0?S.notes[ai].text:'';$('#banner').textContent=ai>=0?S.notes[ai].text:'Aquí verás la nota activa mientras reproduces.';
@@ -340,7 +1353,7 @@ function bulk(){
 $('#bgo').onclick=bulk;
 $('#bto').addEventListener('keydown',e=>{if(e.key==='Enter')bulk()});
 addEventListener('pointerup',e=>{const b=e.target.closest&&e.target.closest('button,input[type=range]');if(b)setTimeout(()=>b.blur(),0)});
-$('#name').addEventListener('input',e=>{if(S){S.name=e.target.value;document.title=S.name||'timesound';save()}});
+$('#name').addEventListener('input',e=>{if(S){S.name=e.target.value;document.title=(S.name?S.name+' | ':'')+'timesound';save()}});
 $('#grid').addEventListener('click',e=>{
  const t=e.target.closest('[data-o],[data-r],[data-d]');if(!t)return;const d=t.dataset;
  if(d.o)location.hash=d.o;
@@ -365,7 +1378,7 @@ addEventListener('keydown',e=>{
  else if(e.code==='Escape'&&cine)toggleCine();
 });
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
-paintVol();applyPanel();applyCine();
+applyTheme();paintVol();applyPanel();applyCine();
 route();
 </script>
 <script type="module" src="sync.js"></script>
